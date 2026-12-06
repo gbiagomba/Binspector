@@ -19,7 +19,7 @@ hex = "0.4"
 time = { version = "0.3", features = ["formatting", "local-offset"] }
 regex = "1.11"
 aho-corasick = "1.1"
-zip = "8.6"
+zip = "9.0"
 tempfile = "3.27"
 rusqlite = { version = "0.40", features = ["bundled"], optional = true }
 goblin = "0.10.7"
@@ -108,7 +108,7 @@ assert_cmd = "2.0"
 flate2 = "1.1.10"
 predicates = "3.1"
 serde_json = "1.0"
-zip = "8.6"
+zip = "9.0"
 
 [features]
 # Everything ships in a default build, so a released binary can write every format,
